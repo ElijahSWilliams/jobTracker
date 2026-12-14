@@ -2,6 +2,10 @@
 
 A full-stack job application management platform built to help users organize their job search, manage application progress, and keep track of employment opportunities in one place.
 
+Overview
+
+Job Tracker is a web application designed to simplify the job search process. Users can manage job applications, organize opportunities by application status, and maintain their application data through a dedicated backend.
+
 ## 🚀 Features
 
 - Dashboard layout with grid-based UI
