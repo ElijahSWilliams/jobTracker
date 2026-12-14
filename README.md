@@ -7,6 +7,7 @@ Live Application: https://elijahswilliams.github.io/jobTracker/
 Overview
 
 Job Tracker is a web application designed to simplify the job search process. Users can manage job applications, organize opportunities by application status, and maintain their application data through a dedicated backend.
+It uses a React and TypeScript frontend connected to a Node.js and Express backend, with MongoDB Atlas providing persistent data storage.
 
 ## 🚀 Features
 
