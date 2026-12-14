@@ -1,6 +1,6 @@
 # 💼 Job Tracker App
 
-A simple job tracking dashboard built with React and TypeScript. This project helps users organize job applications by status such as applied, saved, and interviewing.
+A full-stack job application management platform built to help users organize their job search, manage application progress, and keep track of employment opportunities in one place.
 
 ## 🚀 Features
 
