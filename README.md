@@ -11,11 +11,13 @@ It uses a React and TypeScript frontend connected to a Node.js and Express backe
 
 ## 🚀 Features
 
-- Dashboard layout with grid-based UI
-- Job status sections (Applied, Saved, Interviewing, etc.)
-- Responsive and modern UI design
-- Component-based architecture using React
-- Type-safe development with TypeScript 
+• Application Management: Create and manage job application records.
+• Application Status Tracking: Organize opportunities by stages such as Applied, Saved, and Interviewing.
+• User Authentication: Secure account access and user-specific application management.
+• Persistent Data Storage: Store application information in MongoDB Atlas.
+• Dashboard Interface: View and organize job opportunities through a centralized dashboard.
+• Responsive Design: Access the application across different screen sizes.
+
 
 
 ## 🛠️ Tech Stack
