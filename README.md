@@ -28,13 +28,29 @@ It uses a React and TypeScript frontend connected to a Node.js and Express backe
 - CSS (custom styling)
 
 
-## 🎯 Purpose
+Architecture
 
-This project was built to practice:
-- React component structure
-- CSS Grid layouts
-- TypeScript basics in React
-- Building a real-world style dashboard UI
+Job Tracker follows a client-server architecture.
+
+1. Frontend: React and TypeScript handle the user interface, application state, and interactions.
+2. Backend: Express.js provides the API layer for application functionality and data operations.
+3. Database: MongoDB Atlas stores application and user data.
+4. Authentication: The backend handles authentication and access to protected functionality.
+
+The frontend communicates with the backend through HTTP requests, allowing application data to persist independently of the client.
+
+
+##Project Structure
+
+jobTracker/
+├── backend/
+│   └── Backend application
+├── public/
+│   └── Static assets
+├── src/
+│   └── Frontend application
+├── package.json
+└── README.md
 
 ## 🧠 Future Improvements
 
